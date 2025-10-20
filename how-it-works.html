@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How Zappin Works</title>
+  <link rel="stylesheet" href="/Users/mycircle/Zappin/assets/css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a class="brand" href="/Users/mycircle/Zappin/index.html">
+        <span class="brand__logo" aria-hidden="true"></span>
+        <span>Zappin</span>
+      </a>
+      <nav class="nav-actions">
+        <a class="btn btn--ghost" href="/Users/mycircle/Zappin/pricing.html">Pricing</a>
+        <a class="btn btn--secondary" href="/Users/mycircle/Zappin/onboarding.html">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="h1">How it Works</h1>
+        <div class="tabs" data-tab-group>
+          <div class="tab-list" role="tablist" aria-label="Zappin Journeys" style="margin-top: 12px;">
+            <button class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-providers" id="tab-providers">For Providers</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-customers" id="tab-customers">For Customers</button>
+          </div>
+          <div class="tab-panels">
+            <section id="panel-providers" role="tabpanel" aria-labelledby="tab-providers">
+              <div class="grid-3 grid">
+                <div class="card"><div class="h3">1. Create request</div><p class="p-md">Enter client name, amount, and choose BNPL options.</p></div>
+                <div class="card"><div class="h3">2. Send link</div><p class="p-md">Share via SMS, WhatsApp, or email. No app required.</p></div>
+                <div class="card"><div class="h3">3. Get paid</div><p class="p-md">Payout hits your account. Track status in your dashboard.</p></div>
+              </div>
+            </section>
+            <section id="panel-customers" role="tabpanel" aria-labelledby="tab-customers" hidden>
+              <div class="grid-3 grid">
+                <div class="card"><div class="h3">1. Receive link</div><p class="p-md">Open the link from your provider. Review details.</p></div>
+                <div class="card"><div class="h3">2. Choose plan</div><p class="p-md">Pay now or pick 2-4 installments. See exact schedule.</p></div>
+                <div class="card"><div class="h3">3. Pay over time</div><p class="p-md">First payment today, rest automatically on schedule.</p></div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section">
+    <div class="container">
+      <div class="small">© <span id="year"></span> Zappin. All rights reserved.</div>
+    </div>
+  </footer>
+  <script src="/Users/mycircle/Zappin/assets/js/app.js"></script>
+</body>
+</html>

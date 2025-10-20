@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zappin Dashboard</title>
+  <link rel="stylesheet" href="/Users/mycircle/Zappin/assets/css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a class="brand" href="/Users/mycircle/Zappin/index.html">
+        <span class="brand__logo" aria-hidden="true"></span>
+        <span>Zappin</span>
+      </a>
+      <nav class="nav-actions">
+        <a class="btn btn--ghost" href="/Users/mycircle/Zappin/how-it-works.html">How it works</a>
+        <a class="btn btn--ghost" href="/Users/mycircle/Zappin/pricing.html">Pricing</a>
+        <a class="btn btn--secondary" href="/Users/mycircle/Zappin/onboarding.html">New request</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container grid-2 grid">
+        <div>
+          <div class="h2">Overview</div>
+          <div class="grid-3 grid" style="margin-top: 12px;">
+            <div class="card">
+              <div class="small">Earnings (7d)</div>
+              <div class="h2">£1,240</div>
+            </div>
+            <div class="card">
+              <div class="small">Paid requests</div>
+              <div class="h2">18</div>
+            </div>
+            <div class="card">
+              <div class="small">Pending</div>
+              <div class="h2">5</div>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top: 16px;">
+            <div class="h3">Payment requests</div>
+            <table class="table" style="margin-top: 8px;">
+              <thead>
+                <tr><th>Customer</th><th>Amount</th><th>Plan</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Femi</td><td>£60</td><td>3 x £20</td><td><span class="badge badge--success">Paid</span></td></tr>
+                <tr><td>Ama</td><td>£120</td><td>4 x £30</td><td><span class="badge badge--warning">Pending</span></td></tr>
+                <tr><td>Chuka</td><td>£25</td><td>Pay now</td><td><span class="badge badge--success">Paid</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <aside>
+          <div class="card">
+            <div class="h3">Create BNPL link</div>
+            <form class="input-row" style="margin-top: 10px;" onsubmit="return false;">
+              <input class="input" type="text" placeholder="Customer name" aria-label="Customer name">
+              <input class="input" type="number" placeholder="Amount (e.g., £80)" aria-label="Amount">
+              <select class="input" aria-label="Split plan">
+                <option>Pay now</option>
+                <option>2 payments</option>
+                <option>3 payments</option>
+                <option>4 payments</option>
+              </select>
+              <button class="btn btn--primary">Generate Link</button>
+              <div class="small">Share via SMS/WhatsApp. Track status here.</div>
+            </form>
+          </div>
+
+          <div class="card" style="margin-top: 16px;">
+            <div class="h3">Recent payments</div>
+            <ul class="p-md">
+              <li>£20 from Femi • Today</li>
+              <li>£30 from Ama • Yesterday</li>
+              <li>£25 from Chuka • Tue</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section">
+    <div class="container">
+      <div class="small">© <span id="year"></span> Zappin. All rights reserved.</div>
+    </div>
+  </footer>
+  <script src="/Users/mycircle/Zappin/assets/js/app.js"></script>
+</body>
+</html>

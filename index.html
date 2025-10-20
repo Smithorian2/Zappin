@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zappin – Get Paid Now, Let Clients Pay Small-Small</title>
+  <meta name="description" content="Zappin is a dual-sided payment collection and BNPL tool for local service providers and their customers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/Users/mycircle/Zappin/assets/css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a class="brand" href="/Users/mycircle/Zappin/index.html">
+        <span class="brand__logo" aria-hidden="true"></span>
+        <span>Zappin</span>
+      </a>
+      <nav class="nav-actions">
+        <a class="btn btn--ghost hide-on-mobile" href="#how">How it works</a>
+        <a class="btn btn--ghost hide-on-mobile" href="#pricing">Pricing</a>
+        <a class="btn btn--secondary" href="/Users/mycircle/Zappin/dashboard.html">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero">
+      <div class="container hero__inner">
+        <div>
+          <span class="hero__badge small">Dual-sided payments & BNPL</span>
+          <h1 class="h1" style="margin-top: 12px;">Zappin – Get Paid Now, Let Clients Pay Small-Small</h1>
+          <p class="p-lg" style="margin-top: 8px;">For local service providers and everyday customers. Simple links. Instant payouts. Zero hassle.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="/Users/mycircle/Zappin/onboarding.html">I’m a Service Provider</a>
+            <a class="btn btn--accent" href="/Users/mycircle/Zappin/checkout.html">I’m a Customer</a>
+          </div>
+          <div class="tiles" style="margin-top: 20px;">
+            <div class="tile">
+              <div class="tile__icon">💈</div>
+              <div>
+                <div class="h3">Chuka the Barber</div>
+                <p class="p-md">Sends a link, gets paid instantly. Client can split in 2-4 parts.</p>
+              </div>
+            </div>
+            <div class="tile">
+              <div class="tile__icon">🧹</div>
+              <div>
+                <div class="h3">Ama the Cleaner</div>
+                <p class="p-md">Creates a BNPL request for recurring cleanings. Reliable cashflow.</p>
+              </div>
+            </div>
+            <div class="tile">
+              <div class="tile__icon">🧰</div>
+              <div>
+                <div class="h3">Electrician / Handyman</div>
+                <p class="p-md">Quote today, client pays small-small over time. You get paid now.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="hero-card">
+            <div class="small" style="font-weight: 700; color: #134a7c;">Create a payment link</div>
+            <form class="input-row" style="margin-top: 10px;" onsubmit="return false;">
+              <input class="input" type="text" placeholder="Customer name (e.g., Femi)" aria-label="Customer name">
+              <input class="input" type="number" placeholder="Amount (e.g., £60)" aria-label="Amount">
+              <select class="input" aria-label="Split plan">
+                <option>Pay now</option>
+                <option>Split in 2 payments</option>
+                <option>Split in 3 payments</option>
+                <option>Split in 4 payments</option>
+              </select>
+              <button class="btn btn--primary">Generate Link</button>
+              <div class="small">Example: £15 today, £15 in 30 days, £15 in 60 days, £15 in 90 days.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section section--alt">
+      <div class="container">
+        <h2 class="h2">How it works</h2>
+        <div class="split" style="margin-top: 16px;">
+          <div class="card">
+            <div class="h3">For Providers</div>
+            <div class="steps" style="margin-top: 10px;">
+              <div class="step"><div class="step__num">1.</div> Create request</div>
+              <div class="step"><div class="step__num">2.</div> Send payment link</div>
+              <div class="step"><div class="step__num">3.</div> Get paid instantly</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="h3">For Customers</div>
+            <div class="steps" style="margin-top: 10px;">
+              <div class="step"><div class="step__num">1.</div> Receive link</div>
+              <div class="step"><div class="step__num">2.</div> Choose installment plan</div>
+              <div class="step"><div class="step__num">3.</div> Pay over time</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="h2">Benefits</h2>
+        <div class="split" style="margin-top: 16px;">
+          <div class="card card--highlight">
+            <div class="h3">For Service Providers</div>
+            <ul class="p-md">
+              <li>Instant payouts to your bank</li>
+              <li>BNPL without headaches</li>
+              <li>Simple links, no apps needed for clients</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="h3">For Customers</div>
+            <ul class="p-md">
+              <li>Access services today</li>
+              <li>Pay small-small over time</li>
+              <li>No interest plans available</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <h2 class="h2">What people say</h2>
+        <div class="carousel" style="margin-top: 16px;">
+          <div class="carousel__item card">
+            <div class="h3">Femi the Customer</div>
+            <p class="p-md">“Got a haircut today and split my payment into 3. Super easy.”</p>
+          </div>
+          <div class="carousel__item card">
+            <div class="h3">Chuka the Barber</div>
+            <p class="p-md">“Cash flow is smooth now. I send a link, money hits same day.”</p>
+          </div>
+          <div class="carousel__item card">
+            <div class="h3">Ama the Cleaner</div>
+            <p class="p-md">“BNPL helped me keep regular clients without chasing late payments.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <h2 class="h2">Pricing</h2>
+        <div class="pricing" style="margin-top: 16px;">
+          <div class="card">
+            <div class="h3">Free</div>
+            <div class="price">£0</div>
+            <ul class="p-md">
+              <li>Pay links</li>
+              <li>BNPL (customer pays processing)</li>
+              <li>Basic dashboard</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="/Users/mycircle/Zappin/onboarding.html">Get started</a>
+          </div>
+          <div class="card card--highlight">
+            <div class="h3">Premium</div>
+            <div class="price">£29/mo</div>
+            <ul class="p-md">
+              <li>Instant payouts</li>
+              <li>No interest for clients</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="btn btn--secondary btn--block" href="/Users/mycircle/Zappin/onboarding.html">Start Premium</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="grid">
+          <h2 class="h2">Join the waitlist</h2>
+          <form class="input-row" onsubmit="return false;">
+            <input class="input" type="email" placeholder="Your email" aria-label="Email">
+            <button class="btn btn--primary">Notify me</button>
+          </form>
+          <div class="small">We’ll email you when Zappin is ready in your area.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sticky-cta">
+      <div class="container">
+        <a class="btn btn--primary btn--block" href="/Users/mycircle/Zappin/onboarding.html">Start as Service Provider</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer section">
+    <div class="container">
+      <div class="grid">
+        <div class="small">© <span id="year"></span> Zappin. All rights reserved.</div>
+        <div class="small">Demo • <a href="/Users/mycircle/Zappin/demo.html">Watch video</a> • <a href="/Users/mycircle/Zappin/how-it-works.html">How it works</a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="/Users/mycircle/Zappin/assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Provider Onboarding</title>
+  <link rel="stylesheet" href="/Users/mycircle/Zappin/assets/css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a class="brand" href="/Users/mycircle/Zappin/index.html">
+        <span class="brand__logo" aria-hidden="true"></span>
+        <span>Zappin</span>
+      </a>
+      <nav class="nav-actions">
+        <a class="btn btn--ghost" href="/Users/mycircle/Zappin/how-it-works.html">How it works</a>
+        <a class="btn btn--ghost" href="/Users/mycircle/Zappin/pricing.html">Pricing</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="h1">Get Started</h1>
+        <div class="card" data-wizard>
+          <div class="grid">
+            <div class="small">Step <span data-wizard-step>1</span> of 3</div>
+            <form class="grid" onsubmit="return false;">
+              <fieldset data-wizard-panel>
+                <legend class="h3">About you</legend>
+                <div class="input-row" style="margin-top: 10px;">
+                  <input class="input" placeholder="Full name" aria-label="Full name">
+                  <input class="input" placeholder="Business name" aria-label="Business name">
+                  <select class="input" aria-label="Service category">
+                    <option>Barber</option>
+                    <option>Cleaner</option>
+                    <option>Electrician</option>
+                    <option>Handyman</option>
+                  </select>
+                </div>
+              </fieldset>
+
+              <fieldset data-wizard-panel hidden>
+                <legend class="h3">Payout details</legend>
+                <div class="input-row" style="margin-top: 10px;">
+                  <input class="input" placeholder="Account holder name" aria-label="Account holder name">
+                  <input class="input" placeholder="Account number" aria-label="Account number">
+                  <input class="input" placeholder="Sort code" aria-label="Sort code">
+                </div>
+              </fieldset>
+
+              <fieldset data-wizard-panel hidden>
+                <legend class="h3">Terms</legend>
+                <label class="p-md"><input type="checkbox" style="margin-right: 8px;"> I agree to soft credit and BNPL terms.</label>
+                <div class="small">We only perform soft checks where required for BNPL risk.</div>
+              </fieldset>
+
+              <div class="input-row" style="margin-top: 12px;">
+                <button class="btn btn--ghost" data-wizard-prev>Back</button>
+                <button class="btn btn--primary" data-wizard-next>Next</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section">
+    <div class="container">
+      <div class="small">© <span id="year"></span> Zappin. All rights reserved.</div>
+    </div>
+  </footer>
+  <script src="/Users/mycircle/Zappin/assets/js/app.js"></script>
+</body>
+</html>
